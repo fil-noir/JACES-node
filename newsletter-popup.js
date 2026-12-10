@@ -76,7 +76,7 @@
       '      <p><strong>Données collectées</strong> : e-mail et vos préférences (nouveaux produits / actualités).</p>',
       '      <p><strong>Pourquoi</strong> : vous envoyer les e-mails correspondant à ce que vous avez coché, rien d’autre.</p>',
       '      <p><strong>Qui y a accès</strong> : Supabase (hébergement, UE) et Brevo (envoi des e-mails). Jamais revendu à des tiers.</p>',
-      '      <p><strong>Vos droits</strong> : accès, rectification, suppression à tout moment - un lien de désinscription est présent dans chaque e-mail, ou écrivez à <a href="mailto:jaces@gmail.com">jaces@gmail.com</a>.</p>',
+      '      <p><strong>Vos droits</strong> : accès, rectification, suppression à tout moment - un lien de désinscription est présent dans chaque e-mail, ou écrivez à <a href="mailto:jaceeees75@gmail.com">jaceeees75@gmail.com</a>.</p>',
       '    </div>',
       '  </form>',
       '</div>'
